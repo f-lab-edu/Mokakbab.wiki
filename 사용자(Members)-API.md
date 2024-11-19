@@ -3,7 +3,7 @@
 |--------|------------------|--------------------------------------------|
 | GET    | /:memberId       | 특정 사용자 정보 가져오기                        |
 | PATCH    | /:memberId       | 특정 사용자 정보 수정                           |
-| PATCH    | /:memberId/profile-image       | 특정 사용자 프로필 이미지 수정                           |
+| PATCH    | /:memberId/profile-image       | 특정 사용자 프로필 이미지 수정      |
 
 ***
 
