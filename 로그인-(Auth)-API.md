@@ -38,7 +38,7 @@
 }
 ```
 
-**Exception **
+**Exception**
 - 401 Unauthorized: 이메일 또는 비밀번호가 잘못된 경우
 
 ```json
@@ -89,7 +89,7 @@
    "refreshToken": "jwt-refresh-token"
 }
 ```
-**Exception **
+**Exception**
 
 - 400 Bad Request: 이메일 또는 비밀번호가 누락된 경우
 
@@ -138,7 +138,7 @@ No request body required
 }
 ```
 
-**Exception **
+**Exception**
 
 - 401 Unauthorized: 토큰이 없거나 유효하지 않은 경우
 
@@ -177,7 +177,7 @@ No request body required
    "data": true
 }
 ```
-**Exception **
+**Exception**
 
 - 400 Bad Request: 필수 필드 누락
 
