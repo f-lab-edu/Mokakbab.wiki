@@ -27,12 +27,12 @@ Authorization | Bearer jwt-access-token | JWT 인증을 위한 액세스 토큰
 |--------|------------------|--------------------------------------------|
 | region    | string                  | 조회할 모집글의 지역                        |
 | category  | string                  | 조회할 음식 카테고리 (한식, 양식 등)               |
-| page    | string                  | 페이지 번호 (기본값: 1)                        |
-| limit    | string                  | 페이지 번호 (기본값: 1)                        |
+| limit    | number                  | 페이지 크기 (기본값: 10)                        |
+| after    | string                  | 이전 요청의 마지막 articleId (커서 역할)                        |
 
 **Example Request:**
 ```bash
-GET /articles?region=Seoul&category=한식&page=1&limit=10
+GET /articles?region=Seoul&category=한식&limit=10&after=12345
 ```
 
 #### **Response**
@@ -41,28 +41,35 @@ GET /articles?region=Seoul&category=한식&page=1&limit=10
 ```json
 {
    "success": true,
-   "data": [
-       {
-           "articleId": "12345",
-           "title": "홍대 모각밥 모집",
-           "region": "Seoul",
-           "category": "한식",
-           "startTime": "2024-11-20T18:00:00Z",
-           "endTime": "2024-11-20T20:00:00Z",
-           "likes": 5,
-           "createdAt": "2024-11-19T12:00:00Z"
+   "data": {
+       "list": [
+           {
+               "articleId": "12346",
+               "title": "홍대 모각밥 모집",
+               "region": "Seoul",
+               "category": "한식",
+               "startTime": "2024-11-20T18:00:00Z",
+               "endTime": "2024-11-20T20:00:00Z",
+               "likes": 5,
+               "createdAt": "2024-11-19T12:00:00Z"
+           },
+           {
+               "articleId": "12347",
+               "title": "강남 모각밥 모집",
+               "region": "Seoul",
+               "category": "양식",
+               "startTime": "2024-11-22T19:00:00Z",
+               "endTime": "2024-11-22T21:00:00Z",
+               "likes": 8,
+               "createdAt": "2024-11-19T12:30:00Z"
+           }
+       ],
+       "cursor": {
+           "after": "12347"
        },
-       {
-           "articleId": "12346",
-           "title": "강남 모각밥 모집",
-           "region": "Seoul",
-           "category": "양식",
-           "startTime": "2024-11-22T19:00:00Z",
-           "endTime": "2024-11-22T21:00:00Z",
-           "likes": 8,
-           "createdAt": "2024-11-19T12:30:00Z"
-       }
-   ]
+       "count": 2,
+       "next": "/articles?region=Seoul&category=한식&limit=10&after=12347"
+   }
 }
 ```
 
