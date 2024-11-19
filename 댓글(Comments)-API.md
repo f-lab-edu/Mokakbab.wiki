@@ -182,3 +182,92 @@ No request body required.
    "data": true
 }
 ```
+
+**Exception**
+- 401 Unauthorized: 인증되지 않은 사용자가 요청한 경우
+
+```json
+{
+    "success": false,
+    "timestamp": "2023-02-22T06:25:08.663Z",
+    "status": 401,
+    "message": "인증 토큰이 없거나 유효하지 않습니다",
+    "path": "/comments/98765"
+}
+```
+
+- 403 Forbidden: 삭제 권한이 없는 경우
+
+```json
+{
+    "success": false,
+    "timestamp": "2023-02-22T06:25:08.663Z",
+    "status": 403,
+    "message": "이 댓글을 삭제할 권한이 없습니다",
+    "path": "/comments/98765"
+}
+```
+
+- 404 Not Found: 요청한 댓글을 찾을 수 없는 경우
+
+```json
+{
+    "success": false,
+    "timestamp": "2023-02-22T06:25:08.663Z",
+    "status": 404,
+    "message": "댓글을 찾을 수 없습니다",
+    "path": "/comments/98765"
+}
+```
+
+### [PUT] 댓글 좋아요 (/comments/:commentId/likes)
+
+#### **Headers**
+
+Key | Value | Description
+-- | -- | --
+Authorization | Bearer jwt-access-token | JWT 인증을 위한 액세스 토큰
+
+---
+
+#### **Request**
+No request body required.
+
+#### **Response**
+**Success (200 OK):**
+
+```json
+{
+   "success": true,
+   "data": {
+       "commentId": "98765",
+       "likes": 15
+   }
+}
+```
+
+**Exception**
+- 401 Unauthorized: 인증되지 않은 사용자가 요청한 경우
+
+```json
+{
+    "success": false,
+    "timestamp": "2023-02-22T06:25:08.663Z",
+    "status": 401,
+    "message": "인증 토큰이 없거나 유효하지 않습니다",
+    "path": "/comments/98765"
+}
+```
+
+- 404 Not Found: 요청한 댓글을 찾을 수 없는 경우
+
+```json
+{
+    "success": false,
+    "timestamp": "2023-02-22T06:25:08.663Z",
+    "status": 404,
+    "message": "댓글을 찾을 수 없습니다",
+    "path": "/comments/98765/likes"
+}
+
+```
