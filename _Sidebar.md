@@ -2,7 +2,7 @@
 [🏠 Home](Home)
 
 ## 📜 API 명세서
-- API 명세서
+- [API 명세서](https://github.com/f-lab-edu/Mokakbab/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
   - [로그인 (Auth) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Auth)-API)
   - [사용자(Members) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90(Members)-API)
   - [모집글(Articles) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%AA%A8%EC%A7%91%EA%B8%80(Articles)-API)
