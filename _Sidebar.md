@@ -4,9 +4,11 @@
 ## 📜 API 명세서
 - API 명세서
   - [로그인 (Auth) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Auth)-API)
-  - [사용자(Members) API](API-Specification#사용자user-api)
-  - [모집글(Articles) API](API-Specification#상품product-api)
-  - 
+  - [사용자(Members) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90(Members)-API)
+  - [모집글(Articles) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%AA%A8%EC%A7%91%EA%B8%80(Articles)-API)
+  - [모각밥 참여 (Participations) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%AA%A8%EA%B0%81%EB%B0%A5-%EC%B0%B8%EC%97%AC-(Participations)-API)
+  - [결제 (Payments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EA%B2%B0%EC%A0%9C-(Payments)-API)
+  - [댓글(Comments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%8C%93%EA%B8%80(Comments)-API)
 
 
 ## 📖 Rule
