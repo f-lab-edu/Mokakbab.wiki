@@ -1,11 +1,11 @@
 
-### Auth
+## Auth
 | Method | Endpoint         | Description                                |
 |--------|------------------|--------------------------------------------|
 | POST   | /sign-in         | 사용자 로그인                              |
 | POST   | /sign-up         | 사용자 회원가입                            |
 | POST   | /sign-out        | 사용자 로그아웃                             |
-| PUT    | /verify-email    | 이메일 인증 토큰 검증 및 사용자 활성화       |
+| PATCH    | /verify-email    | 이메일 인증 토큰 검증 및 사용자 활성화       |
 
 
 ***
@@ -88,7 +88,7 @@ No request body required
 }
 ```
 
-### [PUT] 이메일 인증 /auth/verify-email
+### [PATCH] 이메일 인증 /auth/verify-email
 
 #### **Headers**
 | Key            | Value                      | Description                                      |
