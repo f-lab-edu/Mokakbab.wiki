@@ -9,3 +9,4 @@
 | POST    | /:articleId/comments  | 모집글에 댓글 생성      |
 | PATCH    | /:articleId/comments/:commentId  | 모집글에 댓글 수정      |
 | DELETE    | /:articleId/comments/:commentId  | 모집글에 댓글 삭제      |
+| DELETE    | /:articleId/comments/:commentId/likes  | 모집글에 댓글 좋아요      |
