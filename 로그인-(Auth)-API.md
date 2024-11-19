@@ -1,4 +1,3 @@
-# 1. API 명세서
 
 ### Auth
 | Method | Endpoint         | Description                                |
