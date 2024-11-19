@@ -38,6 +38,31 @@
 }
 ```
 
+**Exception **
+- 401 Unauthorized: 이메일 또는 비밀번호가 잘못된 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "이메일 또는 비밀번호가 잘못되었습니다",
+  "path": "경로"
+}
+```
+
+- 400 Bad Request: 이메일 또는 비밀번호가 누락된 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "이메일 또는 비밀번호가 누락되었습니다",
+  "path": "경로"
+}
+```
+
 ### [POST] 회원가입 /auth/sign-up
 
 #### **Headers**
@@ -62,6 +87,30 @@
 {
    "accessToken": "jwt-access-token",
    "refreshToken": "jwt-refresh-token"
+}
+```
+**Exception **
+- 401 Unauthorized: 이메일 또는 비밀번호가 잘못된 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "이메일 또는 비밀번호가 잘못되었습니다",
+  "path": "경로"
+}
+```
+
+- 400 Bad Request: 이메일 또는 비밀번호가 누락된 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "이메일 또는 비밀번호가 누락되었습니다",
+  "path": "경로"
 }
 ```
 
