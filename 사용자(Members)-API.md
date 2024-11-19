@@ -19,13 +19,21 @@ Authorization | Bearer jwt-access-token | JWT 인증을 위한 액세스 토큰
 ---
 
 #### **Request**
-No request body required
+No request body required.
 
 #### **Response**
 **Success (200 OK):**
 
 ```json
 {
-   "data": true
+   "data": {
+       "memberId": "12345",
+       "name": "John Doe",
+       "email": "john.doe@example.com",
+       "profileImage": "https://example.com/profile-image.jpg",
+       "createdAt": "2024-01-01T12:00:00Z",
+       "updatedAt": "2024-11-19T12:00:00Z"
+   }
 }
+
 ```
