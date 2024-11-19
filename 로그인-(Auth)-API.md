@@ -57,7 +57,7 @@
 {
   "success": false,
   "timestamp": "2023-02-22T06:25:08.663Z",
-  "status": 401,
+  "status": 400,
   "message": "이메일 또는 비밀번호가 누락되었습니다",
   "path": "경로"
 }
@@ -90,17 +90,6 @@
 }
 ```
 **Exception **
-- 401 Unauthorized: 이메일 또는 비밀번호가 잘못된 경우
-
-```json
-{
-  "success": false,
-  "timestamp": "2023-02-22T06:25:08.663Z",
-  "status": 401,
-  "message": "이메일 또는 비밀번호가 잘못되었습니다",
-  "path": "경로"
-}
-```
 
 - 400 Bad Request: 이메일 또는 비밀번호가 누락된 경우
 
@@ -108,8 +97,20 @@
 {
   "success": false,
   "timestamp": "2023-02-22T06:25:08.663Z",
-  "status": 401,
+  "status": 400,
   "message": "이메일 또는 비밀번호가 누락되었습니다",
+  "path": "경로"
+}
+```
+
+- 409 Conflict: 이미 존재하는 이메일
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 409,
+  "message": "이미 존재하는 이메일입니다",
   "path": "경로"
 }
 ```
@@ -137,6 +138,20 @@ No request body required
 }
 ```
 
+**Exception **
+
+- 401 Unauthorized: 토큰이 없거나 유효하지 않은 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "토큰이 유효하지 않습니다",
+  "path": "경로"
+}
+```
+
 ### [PATCH] 이메일 인증 /auth/verify-email
 
 #### **Headers**
@@ -160,5 +175,42 @@ No request body required
 ```json
 {
    "data": true
+}
+```
+**Exception **
+
+- 400 Bad Request: 필수 필드 누락
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 400,
+  "message": "필수 필드 누락",
+  "path": "경로"
+}
+```
+
+- 401 Unauthorized: 인증코드가 잘못되었을때
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 401,
+  "message": "인증코드가 잘못되었을때",
+  "path": "경로"
+}
+```
+
+- 404 Not Found: 해당 이메일을 가진 사용자가 없는 경우
+
+```json
+{
+  "success": false,
+  "timestamp": "2023-02-22T06:25:08.663Z",
+  "status": 404,
+  "message": "해당 이메일을 가진 사용자가 없는 경우",
+  "path": "경로"
 }
 ```
