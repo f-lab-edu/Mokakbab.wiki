@@ -12,7 +12,9 @@
 
 ## 📊 ERD (Entity Relationship Diagram)
 
-![image](https://github.com/user-attachments/assets/ae6129ab-5dd0-4e09-9236-2ec5f117e137)
+아래는 프로젝트 데이터베이스 설계 ERD입니다:
+
+![ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
 
 
 ## 📖 Rule
