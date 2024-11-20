@@ -14,7 +14,7 @@
 
 아래는 프로젝트 데이터베이스 설계 ERD입니다:
 
-![ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
+- [ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
 
 
 ## 📖 Rule
