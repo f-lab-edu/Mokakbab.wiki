@@ -10,6 +10,9 @@
   - [결제 (Payments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EA%B2%B0%EC%A0%9C-(Payments)-API)
   - [댓글(Comments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%8C%93%EA%B8%80(Comments)-API)
 
+## 📊 ERD (Entity Relationship Diagram)
+
+![ERD]()
 
 ## 📖 Rule
 - [Rule](Rule)
