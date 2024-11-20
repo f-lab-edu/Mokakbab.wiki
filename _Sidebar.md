@@ -12,7 +12,8 @@
 
 ## 📊 ERD (Entity Relationship Diagram)
 
-![ERD]()
+![image](https://github.com/user-attachments/assets/ae6129ab-5dd0-4e09-9236-2ec5f117e137)
+
 
 ## 📖 Rule
 - [Rule](Rule)
