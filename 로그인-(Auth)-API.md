@@ -16,7 +16,7 @@
 | Key            | Value                      | Description                                      |
 |-----------------|----------------------------|--------------------------------------------------|
 | `Content-Type`  | `application/json`         | 요청 본문이 JSON 형식임을 지정                  |
-| `Authorization` | `Basic base64(username:password)` | 사용자 인증을 위한 Basic Auth 헤더 (Base64) |
+| `Authorization` | `Basic base64(email:password)` | 사용자 인증을 위한 Basic Auth 헤더 (Base64) |
 
 ---
 
