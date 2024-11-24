@@ -5,7 +5,7 @@
 | GET    | /participations/:participationId       | 참여 했던 특정 모각밥 정보 조회                           |
 | POST    | /participations      | 모각밥 참여 신청      |
 | DELETE    | /participations/:participationId      | 모각밥 참여 취소      |
-
+ 특정 모각밥 게시물에 신청한 리스트 가져오기
 ***
 
 ### [GET] 참여한 모각밥 리스트 조회 (/participations)
