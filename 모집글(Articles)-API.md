@@ -6,6 +6,7 @@
 | POST   | /articles                  | 모각밥 특정 모집글 생성                           |
 | PATCH  | /articles/:articleId        | 모각밥 특정 모집글 수정      |
 | PUT    | /articles/:articleId/likes  | 모각밥 특정 모집글 좋아요      |
+모각밥 모집글 이미지 업로드
 
 ***
 
