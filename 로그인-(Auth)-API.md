@@ -6,6 +6,8 @@
 | POST   | /sign-up         | 사용자 회원가입                            |
 | POST   | /sign-out        | 사용자 로그아웃                             |
 | PATCH    | /verify-email    | 이메일 인증 토큰 검증 및 사용자 활성화       |
+| PATCH    | /access-token    | Access Token 재발급              |
+
 
 
 ***
@@ -214,3 +216,39 @@ No request body required
   "path": "경로"
 }
 ```
+
+### [PATCH] Access Token 재발급 /auth/access-token
+
+#### **Headers**
+| Key            | Value                      | Description                                      |
+|----------------|----------------------------|--------------------------------------------------|
+| `Content-Type`  | `application/json`         | 요청 본문이 JSON 형식임을 지정                  |
+| `Authorization` | `Bearer jwt-refresh-token` | 사용자 인증을 위한 Bearer Auth 헤더 (JWT) |
+
+---
+
+#### **Request**
+No request body required
+
+#### **Response**
+**Success (200 OK):**
+
+
+```json
+{
+"accessToken": "new-jwt-access-token"
+}
+```
+
+**Exception**
+
+- 401 Unauthorized: 토큰이 없거나 유효하지 않은 경우
+
+```json
+{
+"success": false,
+"timestamp": "2023-02-22T06:25:08.663Z",
+"status": 401,
+"message": "토큰이 유효하지 않습니다",
+"path": "경로"
+}
