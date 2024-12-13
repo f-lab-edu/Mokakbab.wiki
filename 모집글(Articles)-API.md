@@ -6,8 +6,10 @@
 | POST   | /articles                  | 모각밥 특정 모집글 생성                           |
 | PATCH  | /articles/:articleId        | 모각밥 특정 모집글 수정      |
 | PUT    | /articles/:articleId/likes  | 모각밥 특정 모집글 좋아요      |
-모각밥 모집글 이미지 업로드
-모각밥 모집글 삭제
+| PATCH    | /articles/upload-image    | 모각밥 모집글 이미지 업로드 |
+| DELETE    | /articles/:articleId   | 모각밥 모집글 삭제|
+
+
 ***
 
 ### [GET] 모든 모각밥 모집글 리스트 조회 (/articles)
