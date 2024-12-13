@@ -4,9 +4,10 @@
 | GET    | members/:memberId       | 특정 사용자 정보 가져오기                        |
 | PATCH    | members/:memberId       | 특정 사용자 정보 수정                           |
 | PATCH    | members/:memberId/profile-image       | 특정 사용자 프로필 이미지 수정      |
-| GET    | members/blocks       | 차단된 사용자 리스트 조회      |
-| POST    | members/blocks       | 특정 사용자를 차단      |
-| DELETE    | members/blocks/:blockId       | 특정 사용자를 차단 해제      |
+| DELETE    | members/:memberId       | 특정 사용자 삭제      |
+| GET    | members/blacks       | 차단된 사용자 리스트 조회      |
+| POST    | members/blacks       | 특정 사용자를 차단      |
+| DELETE    | members/blacks/:blackId       | 특정 사용자를 차단 해제      |
 
 
 
