@@ -16,14 +16,14 @@
 - [ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
 
 ## 🚀 부하테스트와 성능개선
-- [테스트 환경과 개요](#)
+- [환경과 개요](https://github.com/f-lab-edu/Mokakbab/wiki/%ED%99%98%EA%B2%BD%EA%B3%BC-%EA%B0%9C%EC%9A%94)
 ### 📈 성능 개선 단계
 - [V1](#)
    - k6 부하 테스트 결과
-   - Flame 그래프 분석과 개선 사항
+   - 프로파일링 결과 및 개선 사항
 - [V2](#)
    - k6 부하 테스트 결과
-   - Flame 그래프 분석과 개선 사항
+   - 프로파일링 결과 및 개선 사항
 
 ## 📖 Rule
 - [Rule](Rule)
