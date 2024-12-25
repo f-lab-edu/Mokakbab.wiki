@@ -25,8 +25,8 @@
    - [특정 게시물의 모각밥 참여 리스트 가져오기](https://github.com/f-lab-edu/Mokakbab/wiki/%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%98-%EB%AA%A8%EA%B0%81%EB%B0%A5-%EC%B0%B8%EC%97%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
        - [k6 부하 테스트 결과](https://github.com/f-lab-edu/Mokakbab/wiki/%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%98-%EB%AA%A8%EA%B0%81%EB%B0%A5-%EC%B0%B8%EC%97%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0#k6-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
        - [프로파일링 결과 및 개선 사항](#)
-   - [[POST] /sign-up](#)
-       - [k6 부하 테스트 결과](#)
+   - [회원가입](https://github.com/f-lab-edu/Mokakbab/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+       - [k6 부하 테스트 결과](https://github.com/f-lab-edu/Mokakbab/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85#k6-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
        - [프로파일링 결과 및 개선 사항](#)
 
 - [V2](#)
