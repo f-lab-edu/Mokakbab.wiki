@@ -1,6 +1,15 @@
 
 ## [GET] /participations/articles/:articleId
 
+## 문제점
+
+### jwt 토큰 
+
+- `auth.service.ts`의 `verifyToken` 부분의 문제
+- nestjs에서 제공하는 `@nestjs/jwt` 패키지를 사용 하는데 
+- 해당키에서 public 키를 가져오는 작업, 토큰을 검증하는 작업 2번의 I/O작업이 발생.
+
+
 ## JWT 제거전
 ### 🔗 **Bubbleprof HTML** 
 
@@ -59,14 +68,6 @@
 - **Dropped Iterations**: 0 (모든 요청 성공)
 - **HTTP Req Waiting**: 평균 1.99ms (최소: 716.62µs, 최대: 246.01ms)
 
-
-## 문제점
-
-### jwt 토큰 
-
-- `auth.service.ts`의 `verifyToken` 부분의 문제
-- nestjs에서 제공하는 `@nestjs/jwt` 패키지를 사용 하는데 
-- 해당키에서 public 키를 가져오는 작업, 토큰을 검증하는 작업 2번의 I/O작업이 발생.
 
 
 
