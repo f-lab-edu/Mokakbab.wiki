@@ -120,6 +120,11 @@ ORDER  BY `participation`.`id` ASC
 LIMIT  11 
 ```
 
+## 해결 완료
+- jwt verify 호출시에 `createPublicKey`함수를 호출 하지 않게 해결
+<img width="1495" alt="image" src="https://github.com/user-attachments/assets/507ab294-6107-44cf-8214-0179b28b1dce" />
+
+
 
 
 
