@@ -1,12 +1,21 @@
 
 ## [GET] /participations/articles/:articleId
 
+## JWT 제거전
 ### 🔗 **Bubbleprof HTML**  
-[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/v2-article-bubble.html)
+[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/participation-auth-bubble.html)
 
 
 ### 🔗 Flame Graph HTML  
-[🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v1/v1-articles-flame.clinic-flame.html)
+[🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/participation-auth-clinic-flame.html)
+
+## JWT 제거후
+### 🔗 **제거후 Bubbleprof HTML**  
+[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/after/bubble.html)
+
+
+### 🔗 제거후 Flame Graph HTML  
+[🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/after/flame.html)
 
 ### JWT 제거 전후 비교
 
