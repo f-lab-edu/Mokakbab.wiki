@@ -3,7 +3,7 @@
 ## **[GET] /articles**
 
 ### 🔗 **Bubbleprof HTML**  
-[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v1/v1-articles-bubble.clinic-bubble.html)
+[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/v2-article-bubble.html)
 
 ---
 
@@ -12,9 +12,8 @@
 | 구간                  | 캡처 이미지                                                                 |
 |-----------------------|-----------------------------------------------------------------------------|
 | **`findAllV2`**       | ![1구간](https://github.com/user-attachments/assets/c1b4af36-2ae2-4a57-8575-ed55c58663c5) |
-| **`findOneByEmail`**  | ![2구간](https://github.com/user-attachments/assets/07d33407-91ac-4ff7-9d3b-65f3d09c5859) |
-| **`class-transformer`** | ![3구간](https://github.com/user-attachments/assets/522348a3-785d-4bdc-828f-981f5b530889) |
-| **`jwt.verify`**      | ![4구간](https://github.com/user-attachments/assets/71ad167b-1fa4-4dc0-b214-1ce02e9e1140) |
+| **`canActivate`**  | ![2구간](https://github.com/user-attachments/assets/07d33407-91ac-4ff7-9d3b-65f3d09c5859) |
+
 
 ---
 
