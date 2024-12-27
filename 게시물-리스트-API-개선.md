@@ -28,14 +28,6 @@
      - 약 58.501ms의 비동기 지연
      - `findOneByEmail`에서 **비동기 지연 58,501ms (79%)**가 발생.
      - `accessToken` 검증 guard 부분에서 지연이 발생 하였습니다.
-
-
-### ✅ **개선 결과**
-1. **쿼리 성능 개선**:
-   - `Raw Query` 사용 후 **쿼리 실행 시간 50% 감소 (1초 → 500ms)**.
-   - (이전 쿼리빌더의 쿼리는 `1s`가 소요됨)
-2. **N+1 문제가 발생 단일 쿼리로 변경**:
-
 #### code
 ```ts
 findOneByEmail(email: string) {
@@ -80,6 +72,36 @@ LEFT JOIN `refresh_token` `memberentity__memberentity_refreshtoken`
 ON `memberentity__memberentity_refreshtoken`.`id` = `memberentity`.`refreshtokenid`
 WHERE `memberentity`.`email` = 'user_1734104474333_i7ppqw@unwilling-attic.name'
 AND `memberentity`.`id` IN (1);
+```
+
+### ✅ **개선 결과**
+1. **쿼리 성능 개선**:
+   - `Raw Query` 사용 후 **쿼리 실행 시간 50% 감소 (1초 → 500ms)**.
+   - (이전 쿼리빌더의 쿼리는 `1s`가 소요됨)
+2. **N+1 문제가 발생 단일 쿼리로 변경**:
+
+#### code
+```ts
+findOneByEmail(email: string) {
+        return this.membersRepository
+            .createQueryBuilder("member")
+            .leftJoinAndSelect("member.refreshToken", "refreshToken")
+            .select(["member.id", "member.email", "refreshToken.token"])
+            .where("member.email = :email", { email })
+            .getOne();
+    }
+```
+
+#### query
+```sql
+SELECT `member`.`id`          AS `member_id`,
+       `member`.`email`       AS `member_email`,
+       `refreshToken`.`token` AS `refreshToken_token`,
+       `refreshToken`.`id`    AS `refreshToken_id`
+FROM   `member` `member`
+       LEFT JOIN `refresh_token` `refreshToken`
+              ON `refreshToken`.`id` = `member`.`refreshtokenid`
+WHERE  `member`.`email` = ? 
 ```
 
 ### Comment
