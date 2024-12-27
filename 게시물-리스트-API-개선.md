@@ -78,7 +78,8 @@ AND `memberentity`.`id` IN (1);
 1. **쿼리 성능 개선**:
    - `Raw Query` 사용 후 **쿼리 실행 시간 50% 감소 (1초 → 500ms)**.
    - (이전 쿼리빌더의 쿼리는 `1s`가 소요됨)
-2. **N+1 문제가 발생 단일 쿼리로 변경**:
+2. **findOne relations 옵션 사용시 고정 쿼리 2개를 보내는 ORM문제**:
+- [findOne 문제에 대해 열려 있는 이슈링크](https://github.com/typeorm/typeorm/issues/5694)
 
 #### code
 ```ts
