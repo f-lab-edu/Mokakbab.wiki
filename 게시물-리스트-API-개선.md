@@ -5,7 +5,6 @@
 ### 🔗 **Bubbleprof HTML**  
 [🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/v2-article-bubble.html)
 
----
 
 ### **Bubbleprof 갤러리**
 
@@ -24,9 +23,10 @@
      - `ArticlesService.findAll2`에서 **비동기 지연 59,295ms (70%)**가 발생.
      - 데이터베이스 쿼리 처리에서 병목 발생.
 
-#### 2. **JWT 검증 문제 (`BearerTokenGuard`)**  
+#### 2. **`BearerTokenGuard` 문제 **  
    - **문제**:  
-     - `canActivate`에서 **비동기 지연 58,501ms (79%)**가 발생.
+     - 약 58.501ms의 비동기 지연
+     - `findOneByEmail`에서 **비동기 지연 58,501ms (79%)**가 발생.
      - `accessToken` 검증 guard 부분에서 지연이 발생 하였습니다.
 
 
