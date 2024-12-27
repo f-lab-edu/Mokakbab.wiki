@@ -11,7 +11,7 @@
 
 ### 🔗 Flame Graph HTML  
 
-**Flame Graph는 CPU 사용량을 분석하고, 코드에서 가장 시간이 많이 소요되는 작업(핫스팟)을 시각적으로 보여주는 도구입니다.**
+- **Flame Graph는 CPU 사용량을 분석하고, 코드에서 가장 시간이 많이 소요되는 작업(핫스팟)을 시각적으로 보여주는 도구입니다.**
 
 - [🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/participation-auth-clinic-flame.html)
 
