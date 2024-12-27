@@ -1,3 +1,13 @@
+
+## [GET] /participations/articles/:articleId
+
+### 🔗 **Bubbleprof HTML**  
+[🔥 Bubbleprof 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v2/v2-article-bubble.html)
+
+
+### 🔗 Flame Graph HTML  
+[🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v1/v1-articles-flame.clinic-flame.html)
+
 ## 문제점
 
 ### jwt 토큰 
