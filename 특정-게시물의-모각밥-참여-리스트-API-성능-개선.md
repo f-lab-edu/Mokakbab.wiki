@@ -8,7 +8,8 @@
 - `auth.service.ts`의 `verifyToken` 부분의 문제
 - nestjs에서 제공하는 `@nestjs/jwt` 패키지를 사용 하는데 
 - 해당키에서 public 키를 가져오는 작업, 토큰을 검증하는 작업 2번의 I/O작업이 발생.
-
+- **제거전 RPS : 160**
+- **제거후 RPS >= 1000**
 
 ## JWT 제거전
 ### 🔗 **Bubbleprof HTML** 
