@@ -33,8 +33,7 @@
        
 
 - [V2](#)
-   - k6 부하 테스트 결과
-   - 프로파일링 결과 및 개선 사항
+   - [게시물 리스트 API 개선 결과](https://github.com/f-lab-edu/Mokakbab/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC%EB%A6%AC%EC%8A%A4%ED%8A%B8%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 
 ## 📖 Rule
 - [Rule](Rule)
