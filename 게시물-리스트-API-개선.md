@@ -11,8 +11,8 @@
 
 | 구간                  | 캡처 이미지                                                                 |
 |-----------------------|-----------------------------------------------------------------------------|
-| **`findAllV2`**       | ![1구간](https://github.com/user-attachments/assets/c1b4af36-2ae2-4a57-8575-ed55c58663c5) |
-| **`canActivate`**  | ![2구간](https://github.com/user-attachments/assets/07d33407-91ac-4ff7-9d3b-65f3d09c5859) |
+| **`findAllV2`**       | ![1구간](https://github.com/user-attachments/assets/e03133a8-939e-4c7e-a422-2b0b2f9f06fd) |
+| **`canActivate`**  | ![2구간](https://github.com/user-attachments/assets/d5a82589-f06e-4a7f-8205-49ed1777f239) |
 
 
 ---
