@@ -121,6 +121,7 @@ LIMIT  11
 ```
 
 ## 해결전
+<img width="1490" alt="image" src="https://github.com/user-attachments/assets/f8891ea3-6a64-4ede-99dd-a51e34b65fa4" />
 
 
 ## 해결 완료
