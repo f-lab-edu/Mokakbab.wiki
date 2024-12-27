@@ -34,8 +34,53 @@
 1. **쿼리 성능 개선**:
    - `Raw Query` 사용 후 **쿼리 실행 시간 50% 감소 (1초 → 500ms)**.
    - (이전 쿼리빌더의 쿼리는 `1s`가 소요됨)
-2. **JWT 검증 개선**:
-   - `verifyAsync`로 변경 후 동기화 문제 제거 및 응답 속도 개선.
+2. **N+1 문제가 발생 단일 쿼리로 변경**:
+
+#### code
+```ts
+findOneByEmail(email: string) {
+        return this.membersRepository.findOne({
+            select: {
+                id: true,
+                email: true,
+                refreshToken: {
+                    token: true,
+                },
+            },
+            where: {
+                email,
+            },
+            relations: {
+                refreshToken: true,
+            },
+        });
+    }
+```
+
+#### query
+```sql
+SELECT DISTINCT `distinctalias`.`memberentity_id` AS `ids_memberentity_id`
+FROM (
+    SELECT `memberentity`.`id` AS `memberentity_id`,
+           `memberentity`.`email` AS `memberentity_email`,
+           `memberentity__memberentity_refreshtoken`.`token` AS `memberentity__memberentity_refreshtoken_token`
+    FROM `member` `memberentity`
+    LEFT JOIN `refresh_token` `memberentity__memberentity_refreshtoken`
+    ON `memberentity__memberentity_refreshtoken`.`id` = `memberentity`.`refreshtokenid`
+    WHERE `memberentity`.`email` = 'user_1734104474333_i7ppqw@unwilling-attic.name'
+) `distinctalias`
+ORDER BY `memberentity_id` ASC 
+LIMIT 1;
+
+SELECT `memberentity`.`id` AS `memberentity_id`,
+       `memberentity`.`email` AS `memberentity_email`,
+       `memberentity__memberentity_refreshtoken`.`token` AS `memberentity__memberentity_refreshtoken_token`
+FROM `member` `memberentity`
+LEFT JOIN `refresh_token` `memberentity__memberentity_refreshtoken`
+ON `memberentity__memberentity_refreshtoken`.`id` = `memberentity`.`refreshtokenid`
+WHERE `memberentity`.`email` = 'user_1734104474333_i7ppqw@unwilling-attic.name'
+AND `memberentity`.`id` IN (1);
+```
 
 ### Comment
 - **쿼리로 해결 할 수 있는 문제는 한계치에 도달 하였고 API를 분리하여 사용자가 병렬로 호출 할 수 있게 수정 해야 될것 같습니다.**
