@@ -8,6 +8,22 @@
 ### 🔗 Flame Graph HTML  
 [🔥 Flame Graph 보기](https://f-lab-edu.github.io/Mokakbab/clinic-report/v1/v1-articles-flame.clinic-flame.html)
 
+### JWT 제거 전후 비교
+
+| **Metric**                  | **제거 전**        | **제거 후**        | **개선 비율**      |
+|-----------------------------|--------------------|--------------------|--------------------|
+| **HTTP Req Duration (avg)** | 16.71ms           | 5.57ms            | **66.7% 감소**      |
+| **HTTP Req Duration (min)** | 8.42ms            | 1.07ms            | **87.3% 감소**      |
+| **HTTP Req Duration (med)** | 12.89ms           | 4.7ms             | **63.5% 감소**      |
+| **HTTP Req Duration (max)** | 412.43ms          | 133.46ms          | **67.6% 감소**      |
+| **P(90) Duration**          | 20.31ms           | 8.86ms            | **56.4% 감소**      |
+| **P(95) Duration**          | 28.34ms           | 11.54ms           | **59.3% 감소**      |
+| **HTTP Req Receiving (avg)**| 180.35µs          | 138.54µs          | **23.2% 감소**      |
+| **HTTP Req Sending (avg)**  | 86.53µs           | 53.63µs           | **38.0% 감소**      |
+| **Iterations**              | 28,801            | 21,601            | **25% 감소**        |
+| **Iteration Duration (avg)**| 1.01s             | 1.0s              | **1% 개선**         |
+
+
 ## 문제점
 
 ### jwt 토큰 
