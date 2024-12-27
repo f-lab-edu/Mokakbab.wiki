@@ -23,7 +23,7 @@
      - `ArticlesService.findAll2`에서 **비동기 지연 59,295ms (70%)**가 발생.
      - 데이터베이스 쿼리 처리에서 병목 발생.
 
-#### 2. **`BearerTokenGuard` 문제 **  
+#### 2. **`BearerTokenGuard` 문제**  
    - **문제**:  
      - 약 58.501ms의 비동기 지연
      - `findOneByEmail`에서 **비동기 지연 58,501ms (79%)**가 발생.
