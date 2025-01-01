@@ -6,7 +6,7 @@
 #### 결과 디테일
 결과 디테일 테이블
 k6 그라파나 시각화
-https://snapshots.raintank.io/dashboard/snapshot/8N3eIFs6O9WWJb2FyoNjoWtcRllJtAXg
+http://localhost:3000/dashboard/snapshot/AFnDBXaCcS7RhQVQNbyIbPqRoGv7vMaw
 
 #### 프로 파일링
 플레임 그래프
