@@ -4,7 +4,10 @@
 ### k6 부하 테스트 결과
 
 #### 결과 디테일
-결과 디테일 테이블
+
+<details>
+<summary>결과 디테일 테이블</summary>
+
 | Metric                  | Avg         | Min         | Med         | Max         | P(90)       | P(95)       |
 |-------------------------|-------------|-------------|-------------|-------------|-------------|-------------|
 | **Checks**              | 100%        | -           | -           | -           | -           | -           |
@@ -24,8 +27,10 @@
 | **VUs (Virtual Users)** | 33          | 33          | -           | 646         | -           | -           |
 | **Max VUs**             | 700         | 700         | -           | 700         | -           | -           |
 
-k6 그라파나 시각화
-https://snapshots.raintank.io/dashboard/snapshot/k3Lo3EQqltmqU6aHXEXvaQZxmjBHzqwV
+</details>
+
+- k6 그라파나 시각화
+- https://snapshots.raintank.io/dashboard/snapshot/k3Lo3EQqltmqU6aHXEXvaQZxmjBHzqwV
 
 #### 프로 파일링
 플레임 그래프
