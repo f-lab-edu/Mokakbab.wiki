@@ -53,3 +53,24 @@ Bubbleprof 그래프
 
 ## participations
 - https://snapshots.raintank.io/dashboard/snapshot/byYaKD3zzyqfr86JoMxrF9FeoRYKadHi
+
+### 결과 디테일 테이블
+
+<details>
+<summary>자세히 보기</summary>
+
+| Metric                  | Avg         | Min         | Med         | Max         | P(90)       | P(95)       |
+|-------------------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| **Checks**              | 100%        | -           | -           | -           | -           | -           |
+| **Data Received**       | 192 MB      | -           | -           | -           | -           | -           |
+| **Data Sent**           | 51 MB       | -           | -           | -           | -           | -           |
+| **HTTP Req Blocked**    | 23.28µs     | 0s          | 2.95µs      | 102.94ms    | 5.62µs      | 7.91µs      |
+| **HTTP Req Connecting** | 18.19µs     | 0s          | 0s          | 102.88ms    | 0s          | 0s          |
+| **HTTP Req Duration**   | 5.72ms      | 349.95µs    | 1.92ms      | 250.45ms    | 6.73ms      | 15.19ms     |
+| **HTTP Req Receiving**  | 54.78µs     | 0s          | 38.45µs     | 38.75ms     | 84µs        | 115.5µs     |
+| **HTTP Req Sending**    | 23.01µs     | 2.83µs      | 11.29µs     | 33.51ms     | 25.25µs     | 37.54µs     |
+| **Iterations**          | 126001      | -           | -           | -           | -           | -           |
+| **Iteration Duration**  | 1s          | 1.02ms      | 1s          | 1.32s       | 1s          | 1.01s       |
+| **Max VUs**             | -           | 1000        | -           | 1000        | -           | -           |
+
+</details>
