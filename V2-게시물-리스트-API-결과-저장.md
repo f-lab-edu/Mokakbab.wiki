@@ -39,6 +39,32 @@ Bubbleprof 그래프
 
 ## 데이터베이스 인덱스 설정
 
+#### 결과 디테일
+
+<details>
+<summary>결과 디테일 테이블</summary>
+
+| Metric                  | Avg         | Min         | Med         | Max         | P(90)       | P(95)       |
+|-------------------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| **Checks**              | 100%        | -           | -           | -           | -           | -           |
+| **Data Received**       | 257 MB      | -           | -           | -           | -           | -           |
+| **Data Received Size**  | 7.82s       | 7.73s       | 7.83s       | 7.9s        | 7.9s        | 7.9s        |
+| **Data Sent**           | 12 MB       | -           | -           | -           | -           | -           |
+| **Dropped Iterations**  | 0           | -           | -           | -           | -           | -           |
+| **HTTP Req Blocked**    | 43.25µs     | 1µs         | 3.2µs       | 44.67ms     | 9.08µs      | 19.33µs     |
+| **HTTP Req Connecting** | 30.31µs     | 0s          | 0s          | 20.48ms     | 0s          | 0s          |
+| **HTTP Req Duration**   | 17.83ms     | 505.44µs    | 3.3ms       | 307.89ms    | 53.08ms     | 111.49ms    |
+| **HTTP Req Receiving**  | 96.53µs     | 12.04µs     | 49.25µs     | 55.92ms     | 126.25µs    | 190.25µs    |
+| **HTTP Req Sending**    | 40.03µs     | 3µs         | 13.79µs     | 42.12ms     | 34.12µs     | 60.95µs     |
+| **HTTP Req Waiting**    | 17.69ms     | 366.61µs    | 3.23ms      | 307.86ms    | 52.83ms     | 111.02ms    |
+| **HTTP Requests**       | 30,601      | -           | -           | -           | -           | -           |
+| **Iteration Duration**  | 1.01s       | 1s          | 1s          | 1.3s        | 1.05s       | 1.11s       |
+| **Iterations**          | 30,601      | -           | -           | -           | -           | -           |
+| **VUs (Virtual Users)** | 51          | 51          | -           | 593         | -           | -           |
+| **Max VUs**             | 700         | 700         | -           | 700         | -           | -           |
+
+</details>
+
 ### 쿼리
 
 ```sql
