@@ -39,6 +39,69 @@ Bubbleprof 그래프
 
 ## 데이터베이스 인덱스 설정
 
+### 쿼리
+
+```sql
+// 메인 쿼리
+WITH filtered_articles AS
+(
+         SELECT   id
+         FROM     articles
+         WHERE    id < ?
+         ORDER BY id DESC limit ? )
+SELECT     article.id           AS "articleId",
+           article.title        AS "title",
+           article.content      AS "content",
+           article.starttime    AS "startTime",
+           article.endtime      AS "endTime",
+           article.articleimage AS "articleImage",
+           article.createdat    AS "createdAt",
+           article.updatedat    AS "updatedAt",
+           member.id            AS "memberId",
+           member.NAME          AS "memberName",
+           member.nickname      AS "memberNickname",
+           member.profileimage  AS "memberProfileImage",
+           category.id          AS "categoryId",
+           category.NAME        AS "categoryName",
+           region.id            AS "regionId",
+           region.NAME          AS "regionName",
+           district.id          AS "districtId",
+           district.NAME        AS "districtName"
+FROM       filtered_articles fa
+JOIN       articles article
+ON         article.id = fa.id
+INNER JOIN member
+ON         member.id = article.memberid
+INNER JOIN category
+ON         category.id = article.categoryid
+INNER JOIN region
+ON         region.id = article.regionid
+INNER JOIN district
+ON         district.id = article.districtid
+ORDER BY   article.id DESC
+
+// 좋아요 개수
+SELECT articleid,
+       Count(*) AS "likeCount"
+FROM   article_likes
+WHERE  articleid IN ( ? )
+GROUP  BY articleid 
+
+// 내가 좋아요 한 게시글
+SELECT DISTINCT articleid
+FROM   article_likes
+WHERE  memberid = ?
+       AND articleid IN ( ? ) 
+
+// 해당 게시글 모각밥 참여 개수
+SELECT articleid,
+       Count(*) AS "participantCount"
+FROM   participation
+WHERE  status = 'ACTIVE'
+       AND articleid IN ( ? )
+GROUP  BY articleid 
+```
+
 ### k6 부하 테스트 결과
 
 #### 결과 디테일
