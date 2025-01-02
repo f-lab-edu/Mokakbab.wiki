@@ -16,7 +16,7 @@
 - [ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
 
 ## 🚀 부하테스트와 성능개선
-- [V1 API 결과]()
+- [V1 API 결과](https://github.com/f-lab-edu/Mokakbab/wiki/V1-API-%EA%B2%B0%EA%B3%BC)
 - [V2 API 개선 결과](https://github.com/f-lab-edu/Mokakbab/wiki/V2-API-%EA%B0%9C%EC%84%A0-%EA%B2%B0%EA%B3%BC)
 <details>
 <summary>V1</summary>
