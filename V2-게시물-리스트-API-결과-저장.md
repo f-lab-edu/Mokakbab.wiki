@@ -161,3 +161,33 @@ Bubbleprof 그래프
 | **Max VUs**             | -           | 1000        | -           | 1000        | -           | -           |
 
 </details>
+
+
+### 쿼리
+```sql
+SELECT `participation`.`id`        AS `participation_id`,
+       `participation`.`memberid`  AS `participation_memberId`,
+       `participation`.`articleid` AS `participation_articleId`,
+       `participation`.`status`    AS `participation_status`,
+       `participation`.`createdat` AS `participation_createdAt`
+FROM   `participation` `participation`
+WHERE  `participation`.`id` > 3
+       AND `participation`.`articleid` = 23640
+       AND `participation`.`status` = 'ACTIVE'
+ORDER  BY `participation`.`id` ASC
+LIMIT  11 
+```
+### 쿼리 실행 계획
+```sql
+-> Limit: 11 row(s)  (cost=1.93 rows=7) (actual time=9.13..9.13 rows=1 loops=1)
+    -> Sort: participation.id, limit input to 11 row(s) per chunk  (cost=1.93 rows=7) (actual time=9.12..9.12 rows=1 loops=1)
+        -> Filter: (participation.`status` = 'ACTIVE')  (cost=1.93 rows=7) (actual time=8.8..8.81 rows=1 loops=1)
+            -> Index lookup on participation using IDX_dd9d5385352af57b512b9d4796 (articleId=23640), with index condition: (participation.id > 3)  (cost=1.93 rows=7) (actual time=8.71..8.72 rows=7 loops=1)
+```
+- Index Lookup: 8.71..8.72ms (인덱스 조회)
+- Filter: 8.8..8.81ms (필터링 작업)
+- Sort: 9.12..9.12ms (정렬 작업)
+- Limit: 9.13..9.13ms (결과 제한)
+
+### 개선 방향
+- status와 articleId 복합 인덱스 설정 추가
