@@ -102,6 +102,30 @@ WHERE  status = 'ACTIVE'
 GROUP  BY articleid 
 ```
 
+- 게시글 모각밥 참여 개수 쿼리 인덱스 변경
+```sql
+-> Group aggregate: count(0)  (cost=44.5 rows=42) (actual time=2.08..6.68 rows=8 loops=1)
+    -> Filter: (participation.`status` = 'ACTIVE')  (cost=40.3 rows=42) (actual time=1.11..6.67 rows=14 loops=1)
+        -> Index range scan on participation using IDX_dd9d5385352af57b512b9d4796 over (articleId = 29990) OR (articleId = 29991) OR (8 more), with index condition: (participation.articleId in (29999,29998,29997,29996,29995,29994,29993,29992,29991,29990))  (cost=40.3 rows=84) (actual time=0.638..6.59 rows=84 loops=1)
+```
+- Group aggregate: 2.08..6.68ms (전체 그룹화 및 COUNT 작업)
+- Filter: 1.11..6.67ms (필터링 작업)
+- Index range scan: 0.638..6.59ms (인덱스 스캔)
+
+### 개선 방향
+- status와 articleId 복합 인덱스 설정 추가
+
+- 게시글 좋아요 PK 복합 인덱스 순서 변경
+```sql
+-> Filter: ((article_likes.memberId = 1) and (article_likes.articleId in (29999,29998,29997,29996,29995,29994,29993,29992,29991,29990)))  (cost=0.6 rows=1) (actual time=0.53..0.53 rows=0 loops=1)
+    -> Covering index skip scan for deduplication on article_likes using PRIMARY over (articleId = 29990) OR (articleId = 29991) OR (8 more)  (cost=0.6 rows=1) (actual time=0.493..0.493 rows=0 loops=1)
+```
+- Index Skip Scan: 0.493..0.493ms (인덱스 스캔 및 중복 제거)
+- Filter: 0.53..0.53ms (필터링 작업)
+
+### 개선 방향
+- memberId,articleId로 복합 인덱스 변경
+
 ### k6 부하 테스트 결과
 
 #### 결과 디테일
