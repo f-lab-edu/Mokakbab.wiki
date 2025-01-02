@@ -124,17 +124,6 @@ GROUP  BY articleid
 | **Index 활용 여부**           | 단일 인덱스만 활용     | 복합 인덱스 활용     | ✅ 최적화         |
 
 
-- 게시글 좋아요 PK 복합 인덱스 순서 변경
-```sql
--> Filter: ((article_likes.memberId = 1) and (article_likes.articleId in (29999,29998,29997,29996,29995,29994,29993,29992,29991,29990)))  (cost=0.6 rows=1) (actual time=0.53..0.53 rows=0 loops=1)
-    -> Covering index skip scan for deduplication on article_likes using PRIMARY over (articleId = 29990) OR (articleId = 29991) OR (8 more)  (cost=0.6 rows=1) (actual time=0.493..0.493 rows=0 loops=1)
-```
-- Index Skip Scan: 0.493..0.493ms (인덱스 스캔 및 중복 제거)
-- Filter: 0.53..0.53ms (필터링 작업)
-
-### 개선 방향
-- memberId,articleId로 복합 인덱스 변경
-
 ### k6 부하 테스트 결과
 
 #### 결과 디테일
