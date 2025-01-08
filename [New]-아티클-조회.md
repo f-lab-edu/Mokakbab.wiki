@@ -1,4 +1,2 @@
-![image](https://github.com/user-attachments/assets/bdac7ecc-8d7c-47df-a4fd-bab34f865039)
-
-
-![image](https://github.com/user-attachments/assets/13072187-b8b1-4406-8b0f-7766878f29ea)
+- [로컬 Article 조회 전체 구간 대시보드](https://snapshots.raintank.io/dashboard/snapshot/LPHoQ5O9sXjrePhWQ6058T5Jc3VjdKFF)
+- [로컬 Article Plateau 대시보드](https://snapshots.raintank.io/dashboard/snapshot/Fr5E9MmfatrXH7j8ASJUR1s85myyIzsJ)
