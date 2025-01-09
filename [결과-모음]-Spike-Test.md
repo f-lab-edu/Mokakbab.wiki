@@ -139,3 +139,11 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 
 ```
 
+
+[Sign-Up]
+Error: connect ETIMEDOUT
+    at PoolConnection._handleTimeoutError (/home/mokakbab/node_modules/mysql2/lib/base/connection.js:200:17)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+
+
