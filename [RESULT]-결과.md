@@ -66,4 +66,8 @@ default ✓ [======================================] 0000/3000 VUs  3m0s
 
 running (3m30.0s), 0000/1000 VUs, 1677 complete and 541 interrupted iterations
 default ✓ [======================================] 0000/1000 VUs  3m0s
+
+<img width="939" alt="image" src="https://github.com/user-attachments/assets/4c2702a1-5b56-428c-bfb3-092b46414bb7" />
+
+- CPU 바운드 문제
 ```
