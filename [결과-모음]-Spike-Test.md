@@ -76,7 +76,6 @@ default ✓ [======================================] 0000/2000 VUs  3m0s
 - [3000 대시보드](https://snapshots.raintank.io/dashboard/snapshot/bHum63QyYHi5Cjk4LGav1AqlOWlgFIr8)
 
 ```
-WARN[0201] Request Failed                                error="Get \"http://211.188.52.168:3000/articles?cursor=23000&limit=10\": dial: i/o timeout"
 
      ✗ articles status is 200
       ↳  92% — ✓ 68280 / ✗ 5222
