@@ -35,3 +35,6 @@
 running (3m21.0s), 0000/2000 VUs, 55948 complete and 21 interrupted iterations
 default ✓ [======================================] 0000/2000 VUs  3m0s
 ```
+
+
+- [버스터블 인스턴스EC2 부하테스트 결과](https://snapshots.raintank.io/dashboard/snapshot/bvhq6yWlBtS0BpgS8AQkAEan8Rf7kPlu)
