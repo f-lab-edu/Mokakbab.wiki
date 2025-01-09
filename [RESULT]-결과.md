@@ -36,38 +36,8 @@ default ✓ [======================================] 0000/3000 VUs  3m0s
 
 ## [모각밥참여리스트]
 
+- [2000램프업](https://snapshots.raintank.io/dashboard/snapshot/CL25SZSy5oVPGv30qcnzriBL6wcPS0PI)
 
 ## [회원가입]
-```
- ✗ signup status is 201
-      ↳  26% — ✓ 450 / ✗ 1243
 
-     checks.........................: 26.58%  450 out of 1693
-     data_received..................: 368 kB  1.8 kB/s
-     data_received_size.............: avg=503.26ms min=499ms    med=504ms    max=507ms   p(90)=504ms    p(95)=504ms   
-     data_sent......................: 572 kB  2.7 kB/s
-     errors.........................: 100.00% 1243 out of 1243
-     http_req_blocked...............: avg=9.69ms   min=2.54µs   med=10.91ms  max=77.95ms p(90)=16.05ms  p(95)=19.15ms 
-     http_req_connecting............: avg=9.46ms   min=0s       med=10.7ms   max=77.73ms p(90)=15.81ms  p(95)=18.65ms 
-     http_req_duration..............: avg=52.12s   min=705.01ms med=59.98s   max=1m0s    p(90)=1m0s     p(95)=1m0s    
-       { expected_response:true }...: avg=30.39s   min=705.01ms med=30.46s   max=59.97s  p(90)=54.21s   p(95)=57.37s  
-     http_req_failed................: 73.41%  1243 out of 1693
-     http_req_receiving.............: avg=112.24µs min=0s       med=0s       max=10.08ms p(90)=375.33µs p(95)=498.13µs
-     http_req_sending...............: avg=238.73µs min=7.91µs   med=151.95µs max=18.84ms p(90)=387.68µs p(95)=577.94µs
-     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s       max=0s      p(90)=0s       p(95)=0s      
-     http_req_waiting...............: avg=52.12s   min=703.65ms med=59.98s   max=1m0s    p(90)=1m0s     p(95)=1m0s    
-     http_reqs......................: 1693    8.061368/s
-     iteration_duration.............: avg=53.06s   min=1.72s    med=1m1s     max=1m1s    p(90)=1m1s     p(95)=1m1s    
-     iterations.....................: 1677    7.985182/s
-     request_fails..................: 100.00% 1243 out of 1243
-     vus............................: 2       min=2            max=1000
-     vus_max........................: 1000    min=1000         max=1000
-
-
-running (3m30.0s), 0000/1000 VUs, 1677 complete and 541 interrupted iterations
-default ✓ [======================================] 0000/1000 VUs  3m0s
-
-<img width="939" alt="image" src="https://github.com/user-attachments/assets/4c2702a1-5b56-428c-bfb3-092b46414bb7" />
-
-- CPU 바운드 문제
-```
+## [이미지 업로드]
