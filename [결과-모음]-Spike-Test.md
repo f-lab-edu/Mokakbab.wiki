@@ -72,8 +72,8 @@ default ✓ [======================================] 0000/2000 VUs  3m0s
 - [2000 대시보드](https://snapshots.raintank.io/dashboard/snapshot/6mqzHLMTRL4nA6kwP3o8WGHL0YFJNRsW)
 
 
-### 4000램프업
-- [4000 대시보드](https://snapshots.raintank.io/dashboard/snapshot/bHum63QyYHi5Cjk4LGav1AqlOWlgFIr8)
+### 3000램프업
+- [3000 대시보드](https://snapshots.raintank.io/dashboard/snapshot/bHum63QyYHi5Cjk4LGav1AqlOWlgFIr8)
 
 ```
 WARN[0201] Request Failed                                error="Get \"http://211.188.52.168:3000/articles?cursor=23000&limit=10\": dial: i/o timeout"
