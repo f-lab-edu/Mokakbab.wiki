@@ -38,3 +38,6 @@ default ✓ [======================================] 0000/2000 VUs  3m0s
 
 
 - [버스터블 인스턴스EC2 부하테스트 결과](https://snapshots.raintank.io/dashboard/snapshot/bvhq6yWlBtS0BpgS8AQkAEan8Rf7kPlu)
+
+<img width="1171" alt="image" src="https://github.com/user-attachments/assets/6b0e8cb8-6daa-428f-8a4e-7eab392d0620" />
+
