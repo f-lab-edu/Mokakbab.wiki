@@ -35,3 +35,39 @@ default ✓ [======================================] 0000/1500 VUs  3m0s
 - 이는 성능 최대치 한계가 아닌것이다. 
 - [램프업 1500 결과 대시보드](https://snapshots.raintank.io/dashboard/snapshot/Q9JgrW0NvQdz8iyUae5cGVKxbxQSVWhA)
 
+## 램프업 2000도 한계치가 아니었음
+
+```
+scenarios: (100.00%) 1 scenario, 2000 max VUs, 3m30s max duration (incl. graceful stop):
+              * default: Up to 2000 looping VUs for 3m0s over 2 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+WARN[0091] The flush operation took higher than the expected set push interval. If you see this message multiple times then the setup or configuration need to be adjusted to achieve a sustainable rate.  output=InfluxDBv1 t=1.393700625s
+
+     ✓ articles status is 200
+
+     checks.........................: 100.00% 33405 out of 33405
+     data_received..................: 299 MB  1.7 MB/s
+     data_received_size.............: avg=8.37s    min=8.28s   med=8.41s    max=8.42s    p(90)=8.42s    p(95)=8.42s   
+     data_sent......................: 13 MB   69 kB/s
+     http_req_blocked...............: avg=1.04ms   min=1.2µs   med=8.66µs   max=325.48ms p(90)=148.77µs p(95)=9.59ms  
+     http_req_connecting............: avg=966.84µs min=0s      med=0s       max=325.32ms p(90)=0s       p(95)=9.33ms  
+     http_req_duration..............: avg=4.62s    min=20.81ms med=2.08s    max=37.2s    p(90)=17.05s   p(95)=21.31s  
+       { expected_response:true }...: avg=4.62s    min=20.81ms med=2.08s    max=37.2s    p(90)=17.05s   p(95)=21.31s  
+     http_req_failed................: 0.00%   0 out of 33405
+     http_req_receiving.............: avg=971.64µs min=11.25µs med=133.37µs max=291.82ms p(90)=1.36ms   p(95)=2.41ms  
+     http_req_sending...............: avg=324.94µs min=3.29µs  med=23.66µs  max=351.18ms p(90)=195.79µs p(95)=436.74µs
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s      
+     http_req_waiting...............: avg=4.62s    min=20.36ms med=2.08s    max=37.2s    p(90)=17.05s   p(95)=21.31s  
+     http_reqs......................: 33405   184.658894/s
+     iteration_duration.............: avg=5.63s    min=1.02s   med=3.08s    max=38.2s    p(90)=18.05s   p(95)=22.31s  
+     iterations.....................: 33405   184.658894/s
+     vus............................: 7       min=7              max=2000
+     vus_max........................: 2000    min=2000           max=2000
+
+
+running (3m00.9s), 0000/2000 VUs, 33405 complete and 0 interrupted iterations
+default ✓ [======================================] 0000/2000 VUs  3m0s
+```
+
+- [2000 대시보드](https://snapshots.raintank.io/dashboard/snapshot/6mqzHLMTRL4nA6kwP3o8WGHL0YFJNRsW)
+
