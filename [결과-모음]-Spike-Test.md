@@ -145,7 +145,8 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - https://snapshots.raintank.io/dashboard/snapshot/EeLaToO2SO0FRyyzuN9N3djGtTgJ6hkM
 - 데이터 일관성 문제 체크
 - 기존 member: 100,000개, verification_code: 100,001개
-
+- 성공한 개수 52333 -> member: 152,333개, verification_code: 152,334개가 있어야 한다.
+- 실제 데이터 : member: 152,893개, verification_code: 152,894개 -> 데이터 정합성이 뭔가 안맞다...
 ```
 ✗ signup status is 201
       ↳  96% — ✓ 52333 / ✗ 2014
