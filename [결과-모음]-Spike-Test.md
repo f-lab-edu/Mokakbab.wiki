@@ -152,3 +152,5 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - 1코어 CPU를 가졌기 떄문에 실제 프로덕션에서는 이렇게 스레드풀을 늘리는것은 좋지 않다. 많은 컨텍스트 스위칭 비용이 발생할 수 있고 필요없는 놀고 있는 스레드풀이 생김
 - UV_THREADPOOL_SIZE=16 node app.js
 
+- https://snapshots.raintank.io/dashboard/snapshot/2gfZ2mOYQXnZMzuUU4SckR2jFsmWeFRZ
+
