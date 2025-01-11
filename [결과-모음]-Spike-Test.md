@@ -148,4 +148,6 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 
 - cpu 이용률 40%밖에 안된다. 즉, libuv에서 i/o작업을 처리하기전까지 cpu가 놀고 있다.
 
+## 해당 사항이 맞는지 확인을 위해서 테스트용으로 스레드풀을 임시적으로 늘려보기.
+- UV_THREADPOOL_SIZE=16 node app.js
 
