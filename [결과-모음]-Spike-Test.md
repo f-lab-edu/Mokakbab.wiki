@@ -10,7 +10,7 @@
 [article 결과]
 - [article 400~500](https://snapshots.raintank.io/dashboard/snapshot/bHum63QyYHi5Cjk4LGav1AqlOWlgFIr8?orgId=0&from=1736419650000&to=1736419690000)
 [pariticipation 결과]
-- [paritipation 500~600)(https://snapshots.raintank.io/dashboard/snapshot/Hc2HdqgCPFTR4LOVhTRnfd5ztGiAgWFn)
+- [paritipation 500~600](https://snapshots.raintank.io/dashboard/snapshot/Hc2HdqgCPFTR4LOVhTRnfd5ztGiAgWFn)
 
 ```
 checks.........................: 94.95%  24465 out of 25765
