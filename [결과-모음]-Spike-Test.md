@@ -154,3 +154,4 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 
 - https://snapshots.raintank.io/dashboard/snapshot/2gfZ2mOYQXnZMzuUU4SckR2jFsmWeFRZ
 - 스레드풀을 늘려주면 에러율은 확실히 줄어드나 duration이나 rps가 크게 개선되진 않는다.
+- 스레드풀을 16개로 늘려주니 CPU 이용률은 10%로 굉장히 떨어졌습니다.
