@@ -4,6 +4,10 @@
 
 - https://snapshots.raintank.io/dashboard/snapshot/qwDLPXsJvxI4Px6KDLxKs4tVxjACzvlR
 - [고원지대420](https://snapshots.raintank.io/dashboard/snapshot/fWrVobdXPsRDtazKJ7tT6kBZ7ymVMTzC)
+- 데이터 정합성 유지됨
+- 성공 요청 24465: member: 124,465, verification_code: 124,466
+
+[article 결과]
 - [article 400~500](https://snapshots.raintank.io/dashboard/snapshot/bHum63QyYHi5Cjk4LGav1AqlOWlgFIr8?orgId=0&from=1736419650000&to=1736419690000)
 
 ```
