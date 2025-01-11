@@ -144,5 +144,8 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - bcypt salt(2), 1코어 libuv 스레드풀 4개
 - https://snapshots.raintank.io/dashboard/snapshot/EeLaToO2SO0FRyyzuN9N3djGtTgJ6hkM
 
+![image](https://github.com/user-attachments/assets/3dd83b01-c135-496b-86b8-4c83de0c41cc)
+
+- cpu 이용률 40%밖에 안된다. 즉, libuv에서 i/o작업을 처리하기전까지 cpu가 놀고 있다.
 
 
