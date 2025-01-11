@@ -143,6 +143,8 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 [Sign-Up]
 - bcypt salt(2), 1코어 libuv 스레드풀 4개
 - https://snapshots.raintank.io/dashboard/snapshot/EeLaToO2SO0FRyyzuN9N3djGtTgJ6hkM
+- 데이터 일관성 문제 체크
+- 기존 member: 100,000개, verification_code: 100,001개
 
 ![image](https://github.com/user-attachments/assets/3dd83b01-c135-496b-86b8-4c83de0c41cc)
 
