@@ -4,6 +4,33 @@
 
 - https://snapshots.raintank.io/dashboard/snapshot/qwDLPXsJvxI4Px6KDLxKs4tVxjACzvlR
 - [고원지대420](https://snapshots.raintank.io/dashboard/snapshot/fWrVobdXPsRDtazKJ7tT6kBZ7ymVMTzC)
+```
+checks.........................: 94.95%  24465 out of 25765
+     data_received..................: 9.2 MB  44 kB/s
+     data_received_size.............: avg=62.74ms  min=60ms    med=63ms     max=65ms     p(90)=63ms     p(95)=63ms    
+     data_sent......................: 6.9 MB  33 kB/s
+     errors.........................: 100.00% 1300 out of 1300
+     http_req_blocked...............: avg=818.31µs min=1.12µs  med=8.66µs   max=466.83ms p(90)=150.92µs p(95)=7.6ms   
+     http_req_connecting............: avg=745.89µs min=0s      med=0s       max=466.5ms  p(90)=0s       p(95)=7.1ms   
+     http_req_duration..............: avg=3.91s    min=32.19ms med=1.01s    max=1m0s     p(90)=1.82s    p(95)=59.98s  
+       { expected_response:true }...: avg=932.64ms min=32.19ms med=943.51ms max=4.57s    p(90)=1.69s    p(95)=1.83s   
+     http_req_failed................: 5.04%   1300 out of 25765
+     http_req_receiving.............: avg=202.3µs  min=0s      med=53µs     max=59.69ms  p(90)=303.19µs p(95)=575.36µs
+     http_req_sending...............: avg=266.53µs min=3.33µs  med=24.91µs  max=46.89ms  p(90)=280.02µs p(95)=721.95µs
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s      
+     http_req_waiting...............: avg=3.91s    min=31.75ms med=1s       max=1m0s     p(90)=1.82s    p(95)=59.98s  
+     http_reqs......................: 25765   122.824564/s
+     iteration_duration.............: avg=4.84s    min=1.03s   med=2.01s    max=1m1s     p(90)=2.83s    p(95)=5.05s   
+     iterations.....................: 25732   122.667249/s
+     request_fails..................: 100.00% 1300 out of 1300
+     vus............................: 1       min=1              max=1500
+     vus_max........................: 1500    min=1500           max=1500
+
+
+running (3m29.8s), 0000/1500 VUs, 25732 complete and 1031 interrupted iterations
+default ✓ [======================================] 0000/1500 VUs  3m0s
+```
+
 
 
 [Articles]
