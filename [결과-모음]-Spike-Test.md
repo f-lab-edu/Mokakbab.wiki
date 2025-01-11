@@ -185,3 +185,7 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 running (3m01.2s), 0000/3000 VUs, 46671 complete and 246 interrupted iterations
 default ✓ [======================================] 0000/3000 VUs  3m0s
 ```
+
+## bcypt제거
+
+- prod3-spike-signup4
