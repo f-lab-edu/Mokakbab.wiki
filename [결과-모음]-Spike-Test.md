@@ -12,6 +12,9 @@
 [pariticipation 결과]
 - [paritipation 500~600](https://snapshots.raintank.io/dashboard/snapshot/Hc2HdqgCPFTR4LOVhTRnfd5ztGiAgWFn)
 
+[aws sdk 이미지 업로드]
+- https://snapshots.raintank.io/dashboard/snapshot/t4oo72gmYBdZS06j2LpVIQVdfyQrXVkU
+
 ```
 checks.........................: 94.95%  24465 out of 25765
      data_received..................: 9.2 MB  44 kB/s
