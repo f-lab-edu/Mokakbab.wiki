@@ -189,3 +189,33 @@ default ✓ [======================================] 0000/3000 VUs  3m0s
 ## bcypt제거
 
 - prod3-spike-signup4
+https://snapshots.raintank.io/dashboard/snapshot/wT7KXzK0xjkdMH1X0yahXHS10wDFZQpr
+```
+ ✗ signup status is 201
+      ↳  99% — ✓ 79491 / ✗ 42
+
+     checks.........................: 99.94%  79491 out of 79533
+     data_received..................: 30 MB   165 kB/s
+     data_received_size.............: avg=62.74ms  min=59ms    med=63ms    max=65ms     p(90)=63ms     p(95)=63ms  
+     data_sent......................: 21 MB   114 kB/s
+     errors.........................: 100.00% 42 out of 42
+     http_req_blocked...............: avg=3.08ms   min=0s      med=11.2µs  max=5.93s    p(90)=248.74µs p(95)=1.36ms
+     http_req_connecting............: avg=2.81ms   min=0s      med=0s      max=5.93s    p(90)=0s       p(95)=0s    
+     http_req_duration..............: avg=2.5s     min=0s      med=2.04s   max=41.53s   p(90)=4.64s    p(95)=5.11s 
+       { expected_response:true }...: avg=2.5s     min=37.27ms med=2.04s   max=41.53s   p(90)=4.64s    p(95)=5.11s 
+     http_req_failed................: 0.05%   42 out of 79533
+     http_req_receiving.............: avg=831.92µs min=0s      med=77.12µs max=699.69ms p(90)=860.31µs p(95)=1.87ms
+     http_req_sending...............: avg=1.86ms   min=0s      med=33.2µs  max=1s       p(90)=926.23µs p(95)=4.23ms
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s      max=0s       p(90)=0s       p(95)=0s    
+     http_req_waiting...............: avg=2.49s    min=0s      med=2.04s   max=41.52s   p(90)=4.64s    p(95)=5.1s  
+     http_reqs......................: 79533   439.323713/s
+     iteration_duration.............: avg=3.52s    min=1.04s   med=3.06s   max=42.63s   p(90)=5.68s    p(95)=6.15s 
+     iterations.....................: 79504   439.163523/s
+     request_fails..................: 100.00% 42 out of 42
+     vus............................: 21      min=3              max=3000
+     vus_max........................: 3000    min=3000           max=3000
+
+
+running (3m01.0s), 0000/3000 VUs, 79504 complete and 46 interrupted iterations
+default ✓ [======================================] 0000/3000 VUs  3m0s
+```
