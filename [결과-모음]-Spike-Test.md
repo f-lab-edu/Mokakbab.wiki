@@ -149,5 +149,6 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - cpu 이용률 40%밖에 안된다. 즉, libuv에서 i/o작업을 처리하기전까지 cpu가 놀고 있다.
 
 ## 해당 사항이 맞는지 확인을 위해서 테스트용으로 스레드풀을 임시적으로 늘려보기.
+- 1코어 CPU를 가졌기 떄문에 실제 프로덕션에서는 이렇게 스레드풀을 늘리는것은 좋지 않다. 많은 컨텍스트 스위칭 비용이 발생할 수 있고 필요없는 놀고 있는 스레드풀이 생김
 - UV_THREADPOOL_SIZE=16 node app.js
 
