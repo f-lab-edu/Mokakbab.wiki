@@ -147,6 +147,19 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - 기존 member: 100,000개, verification_code: 100,001개
 - 성공한 개수 52333 -> member: 152,333개, verification_code: 152,334개가 있어야 한다.
 - 실제 데이터 : member: 152,893개, verification_code: 152,894개 -> 데이터 정합성이 뭔가 안맞다...
+
+```
+registerByEmail: 38.399ms
+registerByEmail2: 1.752ms
+verificationCode: 12.636ms
+createMember: 5.636ms
+
+registerByEmail: 27.18ms
+registerByEmail2: 1.947ms
+verificationCode: 6.24ms
+createMember: 2.651ms
+```
+
 ```
 ✗ signup status is 201
       ↳  96% — ✓ 52333 / ✗ 2014
