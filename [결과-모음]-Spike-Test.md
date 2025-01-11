@@ -155,3 +155,33 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - https://snapshots.raintank.io/dashboard/snapshot/2gfZ2mOYQXnZMzuUU4SckR2jFsmWeFRZ
 - 스레드풀을 늘려주면 에러율은 확실히 줄어드나 duration이나 rps가 크게 개선되진 않는다.
 - 스레드풀을 16개로 늘려주니 CPU 이용률은 10%로 굉장히 떨어졌습니다.
+
+```
+✗ signup status is 201
+      ↳  99% — ✓ 46297 / ✗ 404
+
+     checks.........................: 99.13%  46297 out of 46701
+     data_received..................: 17 MB   96 kB/s
+     data_received_size.............: avg=62.74ms min=60ms   med=63ms     max=65ms     p(90)=63ms     p(95)=63ms  
+     data_sent......................: 12 MB   66 kB/s
+     errors.........................: 100.00% 404 out of 404
+     http_req_blocked...............: avg=3.86ms  min=0s     med=26.29µs  max=5.87s    p(90)=633.16µs p(95)=8.9ms 
+     http_req_connecting............: avg=3.43ms  min=0s     med=0s       max=5.87s    p(90)=0s       p(95)=8.34ms
+     http_req_duration..............: avg=4.89s   min=0s     med=4.77s    max=57.53s   p(90)=7.29s    p(95)=8.4s  
+       { expected_response:true }...: avg=4.89s   min=44.4ms med=4.94s    max=57.53s   p(90)=7.28s    p(95)=8.37s 
+     http_req_failed................: 0.86%   404 out of 46701
+     http_req_receiving.............: avg=1.64ms  min=0s     med=161.66µs max=889.08ms p(90)=1.49ms   p(95)=3.09ms
+     http_req_sending...............: avg=2.78ms  min=0s     med=61.7µs   max=834.17ms p(90)=1.82ms   p(95)=7.46ms
+     http_req_tls_handshaking.......: avg=0s      min=0s     med=0s       max=0s       p(90)=0s       p(95)=0s    
+     http_req_waiting...............: avg=4.88s   min=0s     med=4.77s    max=57.42s   p(90)=7.29s    p(95)=8.4s  
+     http_reqs......................: 46701   257.744264/s
+     iteration_duration.............: avg=5.94s   min=1.04s  med=6.05s    max=58.27s   p(90)=8.49s    p(95)=9.41s 
+     iterations.....................: 46671   257.578693/s
+     request_fails..................: 100.00% 404 out of 404
+     vus............................: 0       min=0              max=3000
+     vus_max........................: 3000    min=3000           max=3000
+
+
+running (3m01.2s), 0000/3000 VUs, 46671 complete and 246 interrupted iterations
+default ✓ [======================================] 0000/3000 VUs  3m0s
+```
