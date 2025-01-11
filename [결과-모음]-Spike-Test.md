@@ -146,6 +146,36 @@ FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memor
 - 데이터 일관성 문제 체크
 - 기존 member: 100,000개, verification_code: 100,001개
 
+```
+✗ signup status is 201
+      ↳  96% — ✓ 52333 / ✗ 2014
+
+     checks.........................: 96.29%  52333 out of 54347
+     data_received..................: 20 MB   109 kB/s
+     data_received_size.............: avg=62.74ms min=60ms    med=63ms     max=65ms     p(90)=63ms     p(95)=63ms  
+     data_sent......................: 14 MB   76 kB/s
+     errors.........................: 100.00% 2014 out of 2014
+     http_req_blocked...............: avg=12.79ms min=0s      med=24.87µs  max=5.92s    p(90)=539.44µs p(95)=8.58ms
+     http_req_connecting............: avg=12.46ms min=0s      med=0s       max=5.91s    p(90)=0s       p(95)=7.2ms 
+     http_req_duration..............: avg=3.93s   min=0s      med=3.66s    max=1m0s     p(90)=5.04s    p(95)=5.33s 
+       { expected_response:true }...: avg=3.54s   min=44.68ms med=3.67s    max=59.9s    p(90)=4.99s    p(95)=5.22s 
+     http_req_failed................: 3.70%   2014 out of 54347
+     http_req_receiving.............: avg=1.28ms  min=0s      med=137.95µs max=563.62ms p(90)=1.31ms   p(95)=2.56ms
+     http_req_sending...............: avg=2.3ms   min=0s      med=58.62µs  max=532.89ms p(90)=2.05ms   p(95)=7.45ms
+     http_req_tls_handshaking.......: avg=0s      min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s    
+     http_req_waiting...............: avg=3.93s   min=0s      med=3.65s    max=1m0s     p(90)=5.04s    p(95)=5.32s 
+     http_reqs......................: 54347   300.829962/s
+     iteration_duration.............: avg=5.13s   min=1.04s   med=4.76s    max=1m1s     p(90)=6.16s    p(95)=6.65s 
+     iterations.....................: 54325   300.708184/s
+     request_fails..................: 100.00% 2014 out of 2014
+     vus............................: 16      min=0              max=3000
+     vus_max........................: 3000    min=2049           max=3000
+
+
+running (3m00.7s), 0000/3000 VUs, 54325 complete and 233 interrupted iterations
+default ✓ [======================================] 0000/3000 VUs  3m0s
+```
+
 ![image](https://github.com/user-attachments/assets/3dd83b01-c135-496b-86b8-4c83de0c41cc)
 
 - cpu 이용률 40%밖에 안된다. 즉, libuv에서 i/o작업을 처리하기전까지 cpu가 놀고 있다.
