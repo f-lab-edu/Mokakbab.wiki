@@ -1,6 +1,6 @@
 # 📚 REST API 명세서
 
-## [로그인 (Auth) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Auth)-API)
+## [인증 (Auth) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Auth)-API)
 
 | Method | Endpoint         | Description                                |
 |--------|------------------|--------------------------------------------|
