@@ -15,15 +15,10 @@
 
 - [ERD](https://github.com/f-lab-edu/Mokakbab/wiki/%F0%9F%93%8A-ERD-(Entity-Relationship-Diagram))
 
-
+<!--
 ## 📖 Rule
 - [Rule](Rule)
 - [GitHub Rule](GitHub-Rule)
 - [Commit Convention](Commit-Convention)
 - [Coding Convention](Coding-Convention)
-
-
-<!--
-  - [결제 (Payments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EA%B2%B0%EC%A0%9C-(Payments)-API)
-  - [댓글(Comments) API](https://github.com/f-lab-edu/Mokakbab/wiki/%EB%8C%93%EA%B8%80(Comments)-API)
 -->
